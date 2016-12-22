@@ -52,10 +52,6 @@ The Emulator allows you to **deploy**, **run**, and **debug** your Cloud Functio
 
         functions call helloWorld
 
-    which should print:
-
-        Hello, World!
-
 1. View the logs:
 
         functions logs read
