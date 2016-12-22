@@ -1,4 +1,4 @@
-# Google Cloud Functions Emulator [![NPM][1]][2] [![Tests][3]][4] [![Coverage][5]][6]
+# Overview [![NPM][1]][2] [![Tests][3]][4] [![Coverage][5]][6]
 
 [1]: https://img.shields.io/npm/v/@google-cloud/functions-emulator.svg?style=flat
 [2]: https://www.npmjs.org/package/@google-cloud/functions-emulator
