@@ -19,7 +19,15 @@ The Emulator allows you to **deploy**, **run**, and **debug** your Cloud Functio
 
 ## How do I get started?
 
-1. Sign up for the [Google Cloud Functions Alpha](https://docs.google.com/a/google.com/forms/d/1WQNWPK3xdLnw4oXPT_AIVR9-gd6DLo5ZIucyxzSQ5fQ/viewform) and explore the [Cloud Functions Documentation](https://cloud.google.com/functions/docs/). 
+1. Sign up for the [Google Cloud Functions Alpha](https://docs.google.com/a/google.com/forms/d/1WQNWPK3xdLnw4oXPT_AIVR9-gd6DLo5ZIucyxzSQ5fQ/viewform) and explore the [Cloud Functions Documentation](https://cloud.google.com/functions/docs/).
+
+1. Write a function:
+
+        mkdir helloworld
+        cd helloworld
+        touch index.js
+        echo 'exports.helloWorld = (req, res) => res.send("Hello, World!");' > index.js
+
 1. Install the Emulator:
 
     NPM:
@@ -31,13 +39,6 @@ The Emulator allows you to **deploy**, **run**, and **debug** your Cloud Functio
         yarn global add @google-cloud/functions-emulator
 
     Or read more in the detailed [[installation instructions|Installation]].
-
-1. Write a function:
-
-        mkdir helloworld
-        cd helloworld
-        touch index.js
-        echo 'exports.helloWorld = (req, res) => res.send("Hello, World!");' > index.js
 
 1. Start the Emulator:
 
