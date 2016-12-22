@@ -52,17 +52,25 @@ The Emulator allows you to **deploy**, **run**, and **debug** your Cloud Functio
 
         functions start
 
+    Get help starting the Emulator with `functions start --help`.
+
 1. Deploy your function:
 
         functions deploy helloWorld --trigger-http
+
+    Get help deploying a function with `functions deploy --help`.
 
 1. Call your function:
 
         functions call helloWorld
 
+    Get help calling a function with `functions call --help`.
+
 1. View the logs:
 
         functions logs read
+
+    Get help reading logs with `functions logs read --help`.
 
 ## Where is the documentation?
 
