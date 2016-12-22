@@ -27,7 +27,7 @@ The Emulator allows you to **deploy**, **run**, and **debug** your Cloud Functio
 
 ## How do I get started?
 
-1. Sign up for the [Google Cloud Functions Alpha](https://docs.google.com/a/google.com/forms/d/1WQNWPK3xdLnw4oXPT_AIVR9-gd6DLo5ZIucyxzSQ5fQ/viewform) and explore the [Cloud Functions Documentation](https://cloud.google.com/functions/docs/).
+1. (Optional, but recommended) Sign up for the [Google Cloud Functions Alpha](https://docs.google.com/a/google.com/forms/d/1WQNWPK3xdLnw4oXPT_AIVR9-gd6DLo5ZIucyxzSQ5fQ/viewform) and explore the [Cloud Functions Documentation](https://cloud.google.com/functions/docs/).
 
 1. Write a function:
 
