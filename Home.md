@@ -21,7 +21,7 @@ _Disclaimer: This is not an official Google product._
 
 ## What is this?
 
-The **Google Cloud Functions Emulator** is a Node.js application that implements the Google Cloud Functions API, and includes a CLI for interacting with the application.
+The **Google Cloud Functions Emulator** is a Node.js application that implements the Google Cloud Functions API, and includes a CLI with which it can be managed.
 
 The Emulator allows you to **deploy**, **run**, and **debug** your Cloud Functions on your local machine before deploying them to the production Google Cloud Functions service.
 
