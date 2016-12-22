@@ -1,4 +1,4 @@
-# Cloud Functions Emulator
+# Google Cloud Functions Emulator
 
 [![NPM][1]][2] [![Tests][3]][4] [![Coverage][5]][6]
 
@@ -11,13 +11,51 @@
 
 _Disclaimer: This is not an official Google product._
 
-This is a simple emulator that allows you to test your Cloud Functions on your
-local machine.
+## What is it?
 
-*@google-cloud/functions-emulator is currently in pre-1.0.0 development. Before
-the 1.0.0 release, backwards compatible changes and bug fixes will bump the patch
-version number and breaking changes will bump the minor version number.*
+The **Google Cloud Functions Emulator** is a Node.js application that implements the Google Cloud Functions API, and includes a CLI for interacting with the application.
 
-## Get Started
+The Emulator allows you to **deploy**, **run**, and **debug** your Cloud Functions on your local machine before deploying them to the production Google Cloud Functions service.
 
-* [[Installation|Installation]]
+## How do I get started?
+
+1. Sign up for the [Google Cloud Functions Alpha](https://docs.google.com/a/google.com/forms/d/1WQNWPK3xdLnw4oXPT_AIVR9-gd6DLo5ZIucyxzSQ5fQ/viewform) and explore the [Cloud Functions Documentation](https://cloud.google.com/functions/docs/). 
+1. Install the Emulator:
+
+    NPM:
+
+        npm install -g @google-cloud/functions-emulator
+
+    Yarn:
+
+        yarn global add @google-cloud/functions-emulator
+
+    Or read more in the detailed [[installation instructions|Installation]].
+
+1. Write a function:
+
+        mkdir helloworld
+        cd helloworld
+        touch index.js
+        echo 'exports.helloWorld = (req, res) => res.send("Hello, World!");' > index.js
+
+1. Start the Emulator:
+
+        functions start
+
+1. Deploy your function:
+
+        functions deploy helloWorld --trigger-http
+
+1. Call your function:
+
+        functions call helloWorld
+
+    which should print:
+
+        Hello, World!
+
+1. View the logs:
+
+        functions logs read
+
