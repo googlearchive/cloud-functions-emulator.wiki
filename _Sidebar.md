@@ -1,4 +1,4 @@
-* [[Overview|Google-Cloud-Functions-Emulator]]
+* [[Overview|Home]]
 * Installation
 * Writing functions
 * Deploying functions
