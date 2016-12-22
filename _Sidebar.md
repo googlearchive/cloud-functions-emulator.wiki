@@ -1,5 +1,5 @@
 * [[Overview|Home]]
-* Installation
+* [[Installation|Installation]]
 * Writing functions
 * Deploying functions
 * Calling functions
