@@ -9,6 +9,10 @@ Or make it always use gRPC:
     functions config set service grpc
     functions call helloWorld
 
+For an explanation of all configuration settings, run the following:
+
+    functions config --help
+
 ## Config file
 
 The Emulator's CLI uses the [configstore][] library to persist configuration settings to a `config.json` file located in your user's home directory.
