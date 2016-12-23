@@ -31,8 +31,8 @@ The Emulator allows you to **deploy**, **run**, and **debug** your Cloud Functio
 
 1. Write a function:
 
-        mkdir helloworld
-        cd helloworld
+        mkdir helloWorld
+        cd helloWorld
         touch index.js
         echo 'exports.helloWorld = (req, res) => res.send("Hello, World!");' > index.js
 
