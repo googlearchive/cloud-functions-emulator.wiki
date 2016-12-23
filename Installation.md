@@ -23,3 +23,21 @@ Adds the `functions` command (and it's alias `functions-emulator`) to your PATH.
 ### Tarball
 
     wget https://github.com/GoogleCloudPlatform/cloud-functions-emulator/archive/master.tar.gz
+
+Once you've got a `cloud-functions-emulator` directory, you need to install dependencies:
+
+NPM:
+
+    cd cloud-functions-emulator
+    npm install --production
+
+Yarn:
+
+    cd cloud-functions-emulator
+    yarn --production
+
+The binaries are available at:
+
+* `bin/functions` - The CLI, you could symlink this into `/usr/local/bin` or something
+* `bin/emulator` - The Emulator service
+* `bin/supervisor` - The Supervisor service
