@@ -47,8 +47,14 @@ A shortcut would be just:
 
 ## Common deployment options
 
-## --local-path
+### --local-path
 
 If your current working directory is not the directory where your code resides, then you can use the `--local-path` option to specify the path to the code that should be deployed, for example:
 
     functions deploy helloWorld --trigger-http --local-path=/path/to/helloworld/
+
+### --entry-point
+
+If you to name the deployed function something other than the name of the function that's exported in your code, then use the `--entry-point` option to specify which exported function the deployment should use. The following examples deploys a function named `helloWorld`, and looks in the code for an exported function named `otherFunction`:
+
+    functions deploy helloWorld --trigger-http --entry-point=otherFunction
