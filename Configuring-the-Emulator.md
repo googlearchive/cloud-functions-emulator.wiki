@@ -1,8 +1,4 @@
-The Google Cloud Functions Emulator accepts configuration from three sources with the following precedence: command-line arguments, configuration file, default settings.
-
-* [Config file](#config-file)
-* [Command-line arguments](#command-line-arguments)
-* [Defaults](#defaults)
+The Google Cloud Functions Emulator accepts configuration from three sources with the following precedence: command-line arguments, configuration file, and default settings.
 
 For example, by default the CLI will talk to the Emulator over REST (HTTP1.1). For a single operation, you could make it use gRPC (HTTP2):
 
