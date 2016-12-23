@@ -1,10 +1,9 @@
 **Table of Contents**
-* [Introduction](#introduction)
 * [Deploying HTTP functions](#deploying-http-functions)
 * [Deploying Background functions](#deploying-background-functions)
 * [Common deployment options](#common-deployment-options)
 
-## Introduction
+## Deploying HTTP functions
 
 They Emulator CLI's `deploy` commands mirrors that of the Cloud SDK. To deploy an HTTP function to the production Google Cloud Functions service you might do this:
 
@@ -21,10 +20,6 @@ While the Emulator _can_ stage your code to a Google Cloud Storage bucket during
 To get the full list of deployment options run:
 
     functions deploy --help
-
-## Deploying HTTP functions
-
-TODO
 
 ## Deploying Background functions
 
