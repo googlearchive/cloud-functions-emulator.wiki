@@ -1,6 +1,17 @@
-The Google Cloud Functions Emulator accepts configuration from two sources: command-line arguments and a configuration file.
+The Google Cloud Functions Emulator accepts configuration from three sources with the following precedence: command-line arguments, configuration file, default settings.
 
-It is recommended that you use the config file to configure the Emulator.
+* [Config file](#config-file)
+* [Command-line arguments](#command-line-arguments)
+* [Defaults](#defaults)
+
+For example, by default the CLI will talk to the Emulator over REST (HTTP1.1). For a single operation, you could make it use gRPC (HTTP2):
+
+    functions call helloWorld --service=grpc
+
+Or make it always use gRPC:
+
+    functions config set service grpc
+    functions call helloWorld
 
 ## Config file
 
@@ -27,5 +38,11 @@ Many commands available in the CLI take a number of optional flags which can be 
     functions <command> --help
 
 Use the config file if your want your settings to persist across restarts of the Emulator.
+
+## Defaults
+
+You can view the default configuration settings with:
+
+    functions config defaults
 
 [configstore]: https://www.npmjs.com/package/configstore
