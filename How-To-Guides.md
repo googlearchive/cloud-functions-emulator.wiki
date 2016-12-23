@@ -1,3 +1,8 @@
+* [[Overview|Home]]
+* [[Installation|Installation]]
+
+------
+
 * [[Configuring the Emulator|Configuring the Emulator]]
 * [[Deploying functions|Deploying functions]]
 * [[Calling functions|Calling functions]]
