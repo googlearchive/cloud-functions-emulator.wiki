@@ -1,1 +1,1 @@
-TODO
+* [[Deploying functions|Deploying functions]]
