@@ -36,6 +36,10 @@ or
 
     functions call helloWorld --file=/path/to/data.json
 
+If your HTTP function sends a response body then it will be printed to your terminal. If your function logs any data then you can view those logs with:
+
+    functions logs read
+
 ## Calling background functions
 
 To call a `helloWorld` background function that's been deployed to the production Google Cloud Functions service you might run the following command:
@@ -53,6 +57,10 @@ To pass data to a background function using the `call` command, use either the `
 or
 
     functions call helloWorld --file=/path/to/data.json
+
+If your background function synchronously returns data, returns a promise that resolves with data, or passes data to the callback, then that data will be printed to your terminal. If your function logs any data then you can view those logs with:
+
+    functions logs read
 
 ### Cloud Storage bucket trigger
 
