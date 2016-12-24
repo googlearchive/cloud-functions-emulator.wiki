@@ -65,3 +65,5 @@ You can manually simulate a [Cloud Storage file](https://cloud.google.com/storag
 You can manually simulate a [Cloud Pub/Sub message](https://cloud.google.com/pubsub/docs/reference/rest/v1/PubsubMessage) when you call the function, for example:
 
     functions call helloWorld --data='{"data":"Sm9obg=="}'
+
+where `"Sm9obg=="` is `"John"` encoded as a `base64` string.
