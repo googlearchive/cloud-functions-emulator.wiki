@@ -48,8 +48,20 @@ With the Emulator it's very similar:
 
 To pass data to a background function using the `call` command, use either the `--data` or `--file` flags:
 
-    functions call helloWorld --data='{"name":"somefile"}'
+    functions call helloWorld --data='{"message":"Hello, World!"}'
 
 or
 
     functions call helloWorld --file=/path/to/data.json
+
+### Cloud Storage bucket trigger
+
+You can manually simulate a [Cloud Storage file](https://cloud.google.com/storage/docs/json_api/v1/objects#resource) when you call the function, for example:
+
+    functions call helloWorld --data='{"name":"test.txt","bucket":"my-bucket"}'
+
+### Cloud Pub/Sub topic trigger
+
+You can manually simulate a [Cloud Pub/Sub message](https://cloud.google.com/pubsub/docs/reference/rest/v1/PubsubMessage) when you call the function, for example:
+
+    functions call helloWorld --data='{"data":"Sm9obg=="}'
