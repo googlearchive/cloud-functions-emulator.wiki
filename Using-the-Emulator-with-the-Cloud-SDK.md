@@ -2,7 +2,10 @@
 
 * [Configuring the SDK to use the Emulator](#configuring-the-sdk-to-use-the-emulator)
 * [Listing locally deployed functions](#listing-locally-deployed-functions)
+* [Describing a locally deployed function](#describing-a-locally-deployed-function)
 * [Calling locally deployed functions](#calling-locally-deployed-functions)
+* [Deleting a locally deployed function](#deleting-a-locally-deployed-function)
+* [Cloud SDK commands that don't work with the Emulator](#cloud-sdk-commands-that-dont-work-with-the-emulator)
 
 ## Configuration the SDK to use the Emulator
 
@@ -53,6 +56,20 @@ You can switch back to your default Cloud SDK configuration at any time:
 
     gcloud alpha functions list
 
+## Describing a locally deployed function
+
+    gcloud alpha functions describe helloWorld
+
 ## Calling locally deployed functions
 
     gcloud alpha functions call helloWorld --data='{"type":"pizza"}'
+
+## Deleting a locally deployed function
+
+    gcloud alpha functions delete helloWorld
+
+## Cloud SDK commands that don't work with the Emulator
+
+The following Cloud SDK commands don't work with the Emulator:
+
+* `gcloud alpha functions logs read` - The Cloud SDK only knows how to read logs in the Cloud, not the local logs
