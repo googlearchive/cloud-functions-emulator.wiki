@@ -41,6 +41,6 @@ If the Emulator is currently running, then you'll see an entry printed like this
 
 If the Emulator is stopped, then it will try to print the path to the log file last used:
 
-    ├───────────────┼─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
-    │ Last log file │ /Users/jmdobry/.nvm/versions/node/v6.9.1/lib/node_modules/@google-cloudfunctions-emulator/logs/cloud-functions-emulator.log │
-    └───────────────┴─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+    ├───────────────┼──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+    │ Last log file │ /Users/jmdobry/.nvm/versions/node/v6.9.1/lib/node_modules/@google-cloud/functions-emulator/logs/cloud-functions-emulator.log │
+    └───────────────┴──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
