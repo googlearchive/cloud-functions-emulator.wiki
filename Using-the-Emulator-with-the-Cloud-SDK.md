@@ -1,4 +1,4 @@
-** Table of Contents**
+**Table of Contents**
 
 * [Configuring the SDK to use the Emulator](#configuring-the-sdk-to-use-the-emulator)
 * [Listing locally deployed functions](#listing-locally-deployed-functions)
@@ -44,6 +44,10 @@ which should print an entry like this:
     ├────────────────┼───────────────────────────┤
     │ Rest Service   │ http://localhost:8008/    │
     ├────────────────┼───────────────────────────┤
+
+You can switch back to your default Cloud SDK configuration at any time:
+
+    gcloud config configurations activate default
 
 ## Listing locally deployed functions
 
