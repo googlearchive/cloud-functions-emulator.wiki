@@ -10,7 +10,7 @@ The Emulator CLI's `call` commands mirrors that of the Cloud SDK. To call a `hel
 
 or
 
-    curl https://location-YOUR_PROJECT_ID.cloudfunctions.net/helloWorld
+    curl https://us-central1-YOUR_PROJECT_ID.cloudfunctions.net/helloWorld
 
 With the Emulator it's very similar:
 
@@ -18,7 +18,7 @@ With the Emulator it's very similar:
 
 or
 
-    curl http://localhost:8010/YOUR_PROJECT_ID/location/helloWorld
+    curl http://localhost:8010/YOUR_PROJECT_ID/local/helloWorld
 
 To get help on the `call` command run:
 
