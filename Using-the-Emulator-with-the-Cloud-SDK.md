@@ -72,4 +72,5 @@ You can switch back to your default Cloud SDK configuration at any time:
 
 The following Cloud SDK commands don't work with the Emulator:
 
-* `gcloud alpha functions logs read` - The Cloud SDK only knows how to read logs in the Cloud, not the local logs
+* `gcloud alpha functions logs read` - The Cloud SDK only knows how to read logs in the Cloud, not the local logs.
+* `gcloud alpha functions deploy` - Currently, the Emulator doesn't support downloading the staged code uploaded by the SDK during deployment.
