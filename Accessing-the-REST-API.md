@@ -12,6 +12,12 @@ When the Emulator starts, it's REST API listens on the host and port as configur
 
     functions status
 
+which should print an entry like this:
+
+    ├────────────────┼───────────────────────────┤
+    │ Rest Service   │ http://localhost:8008/    │
+    ├────────────────┼───────────────────────────┤
+
 ## Creating a client
 
 TODO
