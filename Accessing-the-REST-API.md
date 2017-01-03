@@ -6,7 +6,10 @@
   * [Creating a client for the Emulator's REST API](#creating-a-client-for-the-emulators-rest-api)
   * [Creating a client the production Google Cloud Functions REST API](#bonus-creating-a-client-for-the-production-google-cloud-functions-rest-api)
 * [Making requests](#making-requests)
+  * [Creating a function](#creating-a-functions)
   * [Listing functions](#listing-functions)
+  * [Calling a function](#calling-a-function)
+  * [Getting a function](#getting-a-function)
   * [Deleting a function](#deleting-a-function)
 
 ## The Emulator's REST API
@@ -20,7 +23,7 @@ When the Emulator starts, its REST API listens on the host and port as configure
 which should print an entry like this:
 
     ├────────────────┼───────────────────────────┤
-    │ Rest Service   │ http://localhost:8008/    │
+    │ REST Service   │ http://localhost:8008/    │
     ├────────────────┼───────────────────────────┤
 
 With the REST API listening on [http://localhost:8008/](http://localhost:8008/) then the Emulator's REST discovery document would be available at [http://localhost:8008/$discovery/rest?version=v1beta2](http://localhost:8008/$discovery/rest?version=v1beta2).
@@ -96,6 +99,44 @@ function buildService (callback) {
 
 ## Making requests
 
+### Creating a function
+
+The following creates an HTTP function named `helloWorld`:
+
+```js
+functionsService.projects.locations.functions.create({
+  location: 'projects/YOUR_PROJECT_ID/locations/us-central1',
+  resource: {
+    name: 'projects/YOUR_PROJECT_ID/locations/us-central1/functions/helloWorld',
+    function: {
+      // The zip file containing the function code
+      sourceArchiveUrl: 'gs://YOUR_STAGE_BUCKET/some-file.zip',
+      // This marks the functions as an HTTP function
+      httpsTrigger: {}
+    }
+  }
+}, (err, operation) => {
+  function pollOperation () {
+    functionsClient.operations.get({
+      auth: authClient,
+      name: operation.name
+    }, (err, _operation) => {
+      if (err) {
+        throw err;
+      } else if (_operation.done) {
+        console.log(_operation);
+      } else {
+        process.stdout.write('.');
+        setTimeout(() => pollOperation(), 2000);
+      }
+    });
+  }
+
+  // Start polling
+  pollOperation();
+});
+```
+
 ### Listing functions
 
 The following lists deployed functions:
@@ -103,6 +144,36 @@ The following lists deployed functions:
 ```js
 functionsService.projects.locations.functions.list({
   location: 'projects/YOUR_PROJECT_ID/locations/us-central1'
+}, (err, result) => {
+  console.log(err, result);
+});
+```
+
+### Calling a function
+
+The following calls a function named `helloWorld` and sends it some JSON data:
+
+```js
+functionsService.projects.locations.functions.call({
+  name: 'projects/YOUR_PROJECT_ID/locations/us-central1/functions/helloWorld',
+  resource: {
+    // Customize the object as desired
+    data: {
+      foo: 'bar'
+    }
+  }
+}, (err, result) => {
+  console.log(err, result);
+});
+```
+
+### Getting a function
+
+The following gets a function named `helloWorld`:
+
+```js
+functionsService.projects.locations.functions.get({
+  name: 'projects/YOUR_PROJECT_ID/locations/us-central1/functions/helloWorld'
 }, (err, result) => {
   console.log(err, result);
 });
