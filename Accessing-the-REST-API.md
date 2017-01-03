@@ -29,7 +29,7 @@ Just as the [Google APIs Node.js Client](https://github.com/google/google-api-no
 1. Create a client for the Emulator's REST API:
 
         const google = require('googleapis');
-        const DISCOVERY_URL = 'https://cloudfunctions.googleapis.com/$discovery/rest?version=v1beta2';
+        const DISCOVERY_URL = 'http://localhost:8008/$discovery/rest?version=v1beta2';
 
         function buildService (callback) {
           google.discoverAPI(DISCOVERY_URL, (err, functionsService) => {
