@@ -4,7 +4,7 @@
 * [Creating a client](#creating-a-client)
   * [Installing the Google APIs Node.js Client](#installing-the-google-apis-nodejs-client)
   * [Creating a client for the Emulator's REST API](#creating-a-client-for-the-emulators-rest-api)
-  * [Bonus: Creating a client the production Google Cloud Functions REST API](#bonus-creating-a-client-for-the-production-google-cloud-functions-rest-api)
+  * [Creating a client the production Google Cloud Functions REST API](#bonus-creating-a-client-for-the-production-google-cloud-functions-rest-api)
 * [Making requests](#making-requests)
   * [Listing functions](#listing-functions)
   * [Deleting a function](#deleting-a-function)
@@ -52,7 +52,7 @@ function buildService (callback) {
 }
 ```
 
-### Bonus: Creating a client for the production Google Cloud Functions REST API
+### Creating a client for the production Google Cloud Functions REST API
 
 Create a client for the production Cloud Functions REST API:
 
