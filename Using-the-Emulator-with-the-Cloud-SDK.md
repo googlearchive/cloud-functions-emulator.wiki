@@ -30,7 +30,6 @@ You probably want your default Cloud SDK configuration to talk the production Go
 
 In your new configuration, copy over some of the values from your default config:
 
-    gcloud config set compute/region us-central1
     gcloud config set account YOUR_EMAIL@gmail.com
     gcloud config set project YOUR_PROJECT_ID
 
