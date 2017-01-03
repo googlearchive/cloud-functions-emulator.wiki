@@ -52,48 +52,50 @@ function buildService (callback) {
 }
 ```
 
-1. Bonus: Create a client for the production Cloud Functions REST API:
+### Bonus: Creating a client for the production Google Cloud Functions REST API
 
-    ```js
-    const google = require('googleapis');
-    const DISCOVERY_URL = 'https://cloudfunctions.googleapis.com/$discovery/rest?version=v1beta2';
+Create a client for the production Cloud Functions REST API:
 
-    function buildService (callback) {
-      // Obtain credentials. This requires the following environment variables:
-      //   - GCLOUD_PROJECT
-      //   - GOOGLE_APPLICATION_CREDENTIALS
-      google.auth.getApplicationDefault((err, authClient) => {
-        if (err) {
-          throw err;
-        }
+```js
+const google = require('googleapis');
+const DISCOVERY_URL = 'https://cloudfunctions.googleapis.com/$discovery/rest?version=v1beta2';
 
-        if (authClient.createScopedRequired && authClient.createScopedRequired()) {
-          authClient = authClient.createScoped([
-            'https://www.googleapis.com/auth/cloud-platform'
-          ]);
-        }
-
-        const options = {
-          // Supply the credentials to the new service
-          auth: authClient
-        };
-
-        google.discoverAPI(DISCOVERY_URL, options, (err, functionsService) => {
-          if (err) {
-            throw err;
-          }
-
-          callback(null, functionsService);
-        });
-      });
+function buildService (callback) {
+  // Obtain credentials. This requires the following environment variables:
+  //   - GCLOUD_PROJECT
+  //   - GOOGLE_APPLICATION_CREDENTIALS
+  google.auth.getApplicationDefault((err, authClient) => {
+    if (err) {
+      throw err;
     }
-    ```
+
+    if (authClient.createScopedRequired && authClient.createScopedRequired()) {
+      authClient = authClient.createScoped([
+        'https://www.googleapis.com/auth/cloud-platform'
+      ]);
+    }
+
+    const options = {
+      // Supply the credentials to the new service
+      auth: authClient
+    };
+
+    google.discoverAPI(DISCOVERY_URL, options, (err, functionsService) => {
+      if (err) {
+        throw err;
+      }
+
+      callback(null, functionsService);
+    });
+  });
+}
+```
 
 ## Making requests
 
 ### Listing functions
 
-The following lists functions:
+The following lists deployed functions:
 
 ```js
 functionsService.projects.locations.functions.list({
@@ -105,7 +107,7 @@ functionsService.projects.locations.functions.list({
 
 ### Deleting a function
 
-The following delete a function named `helloWorld`:
+The following deletes a function named `helloWorld`:
 
 ```js
 functionsService.projects.locations.functions.delete({
