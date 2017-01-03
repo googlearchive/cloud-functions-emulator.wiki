@@ -50,7 +50,8 @@ const DISCOVERY_URL = 'http://localhost:8008/$discovery/rest?version=v1beta2';
 function buildService (callback) {
   google.discoverAPI(DISCOVERY_URL, (err, functionsService) => {
     if (err) {
-      throw err;
+      callback(err);
+      return;
     }
 
     callback(null, functionsService);
@@ -72,7 +73,8 @@ function buildService (callback) {
   //   - GOOGLE_APPLICATION_CREDENTIALS
   google.auth.getApplicationDefault((err, authClient) => {
     if (err) {
-      throw err;
+      callback(err);
+      return;
     }
 
     if (authClient.createScopedRequired && authClient.createScopedRequired()) {
@@ -88,7 +90,8 @@ function buildService (callback) {
 
     google.discoverAPI(DISCOVERY_URL, options, (err, functionsService) => {
       if (err) {
-        throw err;
+        callback(err);
+        return;
       }
 
       callback(null, functionsService);
