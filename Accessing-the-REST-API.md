@@ -2,7 +2,12 @@
 
 * [The Emulator's REST API](#the-emulators-rest-api)
 * [Creating a client](#creating-a-client)
-* [Making a request](#making-a-request)
+  * [Installing the Google APIs Node.js Client](#installing-the-google-apis-nodejs-client)
+  * [Creating a client for the Emulator's REST API]()
+  * [Bonus: Creating a client the production Google Cloud Functions REST API]()
+* [Making requests](#making-requests)
+  * [Listing functions](#listing-functions)
+  * [Deleting a function](#deleting-a-function)
 
 ## The Emulator's REST API
 
@@ -22,26 +27,30 @@ which should print an entry like this:
 
 Just as the [Google APIs Node.js Client](https://github.com/google/google-api-nodejs-client) can be used to communicate with the production Google Cloud Functions REST API, it can be used to communicate with the Emulator's REST API.
 
-1. Install the `googleapis` package:
+### Installing the Google APIs Node.js Client
 
-        npm install --save googleapis
+Install the `googleapis` package:
 
-1. Create a client for the Emulator's REST API:
+    npm install --save googleapis
 
-    ```js
-    const google = require('googleapis');
-    const DISCOVERY_URL = 'http://localhost:8008/$discovery/rest?version=v1beta2';
+### Creating a client for the Emulator's REST API
 
-    function buildService (callback) {
-      google.discoverAPI(DISCOVERY_URL, (err, functionsService) => {
-        if (err) {
-          throw err;
-        }
+Create a client for the Emulator's REST API:
 
-        callback(null, functionsService);
-      });
+```js
+const google = require('googleapis');
+const DISCOVERY_URL = 'http://localhost:8008/$discovery/rest?version=v1beta2';
+
+function buildService (callback) {
+  google.discoverAPI(DISCOVERY_URL, (err, functionsService) => {
+    if (err) {
+      throw err;
     }
-    ```
+
+    callback(null, functionsService);
+  });
+}
+```
 
 1. Bonus: Create a client for the production Cloud Functions REST API:
 
