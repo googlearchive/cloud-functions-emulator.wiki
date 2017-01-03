@@ -41,6 +41,7 @@ Create a client for the Emulator's REST API:
 
 ```js
 const google = require('googleapis');
+// Adjust localhost:8008 to match the host and port where your Emulator is running
 const DISCOVERY_URL = 'http://localhost:8008/$discovery/rest?version=v1beta2';
 
 function buildService (callback) {
