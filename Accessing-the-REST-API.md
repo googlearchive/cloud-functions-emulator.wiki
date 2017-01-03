@@ -108,12 +108,10 @@ functionsService.projects.locations.functions.create({
   location: 'projects/YOUR_PROJECT_ID/locations/us-central1',
   resource: {
     name: 'projects/YOUR_PROJECT_ID/locations/us-central1/functions/helloWorld',
-    function: {
-      // The zip file containing the function code
-      sourceArchiveUrl: 'gs://YOUR_STAGE_BUCKET/some-file.zip',
-      // This marks the functions as an HTTP function
-      httpsTrigger: {}
-    }
+    // The zip file containing the function code
+    sourceArchiveUrl: 'gs://YOUR_STAGE_BUCKET/some-file.zip',
+    // This marks the functions as an HTTP function
+    httpsTrigger: {}
   }
 }, (err, operation) => {
   function pollOperation () {
