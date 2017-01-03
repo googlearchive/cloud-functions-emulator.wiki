@@ -41,16 +41,6 @@ Just as the [Google APIs Node.js Client](https://github.com/google/google-api-no
           });
         }
 
-    You can verify the hostname of the Emulator's REST service with:
-
-        functions status
-
-    which should print an entry like this:
-
-        ├────────────────┼───────────────────────────┤
-        │ Rest Service   │ http://localhost:8008/    │
-        ├────────────────┼───────────────────────────┤
-
 1. Bonus: Create a client for the production Cloud Functions REST API:
 
         const google = require('googleapis');
