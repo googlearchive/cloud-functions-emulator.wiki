@@ -6,7 +6,7 @@
   * [Creating a client for the Emulator's REST API](#creating-a-client-for-the-emulators-rest-api)
   * [Creating a client the production Google Cloud Functions REST API](#bonus-creating-a-client-for-the-production-google-cloud-functions-rest-api)
 * [Making requests](#making-requests)
-  * [Creating a function](#creating-a-functions)
+  * [Creating a function](#creating-a-function)
   * [Listing functions](#listing-functions)
   * [Calling a function](#calling-a-function)
   * [Getting a function](#getting-a-function)
