@@ -11,7 +11,7 @@
 
 ## The Emulator's REST API
 
-The Emulator implements the Google Cloud Functions REST API as defined in https://cloudfunctions.googleapis.com/$discovery/rest?version=v1beta2. The Emulator exposes it's own discovery document at http://localhost:8008/$discovery/rest?version=v1beta2.
+The Emulator implements the Google Cloud Functions REST API as defined in https://cloudfunctions.googleapis.com/$discovery/rest?version=v1beta2. The Emulator exposes it's own discovery document at `http://EMULATOR_HOST:EMULATOR_PORT/$discovery/rest?version=v1beta2`.
 
 When the Emulator starts, it's REST API listens on the host and port as configured in the `restHost` and `restPort` settings, which default to `localhost` and `8008`, respectively. You can see the hostname on which the Emulator's REST API is listening by running:
 
