@@ -22,9 +22,9 @@ which should print an entry like this:
 
 Just as the [Google APIs Node.js Client](https://github.com/google/google-api-nodejs-client) can be used to communicate with the production Google Cloud Functions REST API, it can be used to communicate with the Emulator's REST API.
 
-1. Install the `googleapi` package:
+1. Install the `googleapis` package:
 
-    npm install --save googleapis
+        npm install --save googleapis
 
 1. Create a client for the Emulator's REST API:
 
