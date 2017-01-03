@@ -44,7 +44,7 @@ You can verify the hostname of the Emulator's REST service with:
 which should print an entry like this:
 
     ├────────────────┼───────────────────────────┤
-    │ Rest Service   │ http://localhost:8008/    │
+    │ REST Service   │ http://localhost:8008/    │
     ├────────────────┼───────────────────────────┤
 
 You can switch back to your default Cloud SDK configuration at any time:
