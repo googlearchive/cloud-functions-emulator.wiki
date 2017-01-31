@@ -18,7 +18,9 @@ The Chrome DevTools are a set of web authoring and debugging tools built into Go
 
         functions restart
 
-    You should see `Inspect mode is enabled for the Supervisor. During function execution the debugger will listen on port 9229 and the Chrome debugging URL will be printed to the console.` printed to the console.
+    You should see something like the following printed to the console:
+
+        Inspect mode is enabled for the Supervisor. During function execution the debugger will listen on port 9229 and the Chrome debugging URL will be printed to the console.
 
 1. Deploy a function.
 1. Call the function.
