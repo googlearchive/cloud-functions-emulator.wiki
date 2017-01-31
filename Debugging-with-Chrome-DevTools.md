@@ -31,6 +31,9 @@ The Chrome DevTools are a set of web authoring and debugging tools built into Go
 
             chrome-devtools://devtools/remote/serve_file/@60cd6e859b9f557d2312f5bf532f6aec5f284980/inspector.html?experiments=true&v8only=true&ws=localhost:9229/fae86ac1-2e59-46b8-9b08-3e997104662c
 
+1. Paste the printed `chrome-devtools` URI into a new tab in Chrome.
+1. Script execution will be paused on the first line of the Emulator's `worker.js` file.
+
 ## Debugging functions in `inprocess` isolation mode
 
 TODO
