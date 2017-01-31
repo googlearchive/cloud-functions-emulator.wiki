@@ -10,7 +10,7 @@ The Chrome DevTools are a set of web authoring and debugging tools built into Go
 
 ## Debugging functions in `childprocess` isolation mode
 
-In `childprocess` isolation mode, functions are invoked in their own processes, separate from the main Emulator process. This is more secure and safer for the Emulator, but it means the debugger is started on function invocation.
+In `childprocess` isolation mode, functions are invoked in their own processes, separate from the main Emulator process. This is more secure and safer for the Emulator, but it means a debugger must be started and shutdown for every function invocation.
 
 1. Switch to `childprocess` isolation mode.
 
