@@ -28,8 +28,8 @@ In `childprocess` isolation mode, functions are invoked in their own processes, 
 
         Inspect mode is enabled for the Supervisor. During function execution the debugger will listen on port 9229 and the Chrome debugging URL will be printed to the console.
 
-1. Deploy a function.
-1. Call the function.
+1. [Deploy your function](https://github.com/GoogleCloudPlatform/cloud-functions-emulator/wiki/Deploying-functions), if you haven't already.
+1. [Call your function](https://github.com/GoogleCloudPlatform/cloud-functions-emulator/wiki/Calling-functions).
 
     You should see something like the following printed to the console:
     
@@ -37,7 +37,7 @@ In `childprocess` isolation mode, functions are invoked in their own processes, 
 
             chrome-devtools://devtools/remote/serve_file/@60cd6e859b9f557d2312f5bf532f6aec5f284980/inspector.html?experiments=true&v8only=true&ws=localhost:9229/fae86ac1-2e59-46b8-9b08-3e997104662c
 
-1. Paste the printed `chrome-devtools` URI into a new tab in Chrome.
+1. Open the printed `chrome-devtools` URI into a new tab in Chrome.
 1. Script execution will be paused on the first line of the Emulator's `worker.js` file, seen below:
 
     ![Chrome Debugging 1](https://github.com/GoogleCloudPlatform/cloud-functions-emulator/blob/master/docs/images/debugging-chrome-1.png)
@@ -74,25 +74,19 @@ In `inprocess` isolation mode, functions are invoked within the main Emulator pr
 
     You should see something like the following printed to the console:
 
-        Inspect mode is enabled for the Supervisor. During function execution the debugger will listen on port 9229 and the Chrome debugging URL will be printed to the console.
+        Started in inspect mode. Connect to the debugger on port 9229 (e.g. using the "node2" launch type in VSCode), or open the following URL in Chrome:
 
-1. Deploy a function.
-1. Call the function.
+            chrome-devtools://devtools/remote/serve_file/@60cd6e859b9f557d2312f5bf532f6aec5f284980/inspector.html?experiments=true&v8only=true&ws=localhost:9229/87d62bf0-e12e-43f5-96ec-e253e45ebf34
+
+1. Open the printed `chrome-devtools` URI into a new tab in Chrome.
+1. [Deploy your function](https://github.com/GoogleCloudPlatform/cloud-functions-emulator/wiki/Deploying-functions), if you haven't already.
+1. [Call your function](https://github.com/GoogleCloudPlatform/cloud-functions-emulator/wiki/Calling-functions).
 
     You should see something like the following printed to the console:
     
-        Function execution paused. Connect to the debugger on port 9229 (e.g. using the "node2" launch type in VSCode), or open the following URL in Chrome:
+        Function execution paused. Connect to the debugger on port 9229 (e.g. using the "node2" launch type in VSCode).
 
-            chrome-devtools://devtools/remote/serve_file/@60cd6e859b9f557d2312f5bf532f6aec5f284980/inspector.html?experiments=true&v8only=true&ws=localhost:9229/fae86ac1-2e59-46b8-9b08-3e997104662c
-
-1. Paste the printed `chrome-devtools` URI into a new tab in Chrome.
-1. Script execution will be paused on the first line of the Emulator's `worker.js` file, seen below:
-
-    ![Chrome Debugging 1](https://github.com/GoogleCloudPlatform/cloud-functions-emulator/blob/master/docs/images/debugging-chrome-1.png)
-
-1. At this point your function code has not yet been loaded into the worker.
-
-    Click "Resume script execution" once to load your function into the debugger prior to invoking your function. The script will pause again right before the line that would invoke your function, seen below.
+1. Script execution will be paused right before the line that would invoke your function, seen below.
 
     ![Chrome Debugging 2](https://github.com/GoogleCloudPlatform/cloud-functions-emulator/blob/master/docs/images/debugging-chrome-2.png)
 
@@ -101,8 +95,6 @@ In `inprocess` isolation mode, functions are invoked within the main Emulator pr
 1. Click "Resume script execution" again to invoke your function and move the debugger into your code, seen below:
 
     ![Chrome Debugging 3](https://github.com/GoogleCloudPlatform/cloud-functions-emulator/blob/master/docs/images/debugging-chrome-3.png)
-
-1. Close the Chrome tab when your function exits to close down the debugger and release your terminal, which will print any function output.
 
 ## Additional Chrome DevTools reading
 
