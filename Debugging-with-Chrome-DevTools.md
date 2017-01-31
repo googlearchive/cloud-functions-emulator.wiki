@@ -48,7 +48,7 @@ In `childprocess isolation mode, functions are invoked in their own processes, s
 
     ![Chrome Debugging 2](https://github.com/GoogleCloudPlatform/cloud-functions-emulator/blob/master/docs/images/debugging-chrome-2.png)
 
-    Take this opportunity to find your source code files in the left pane's file navigator in order to set breakpoints within your code. Here's an example:
+    Take this opportunity to find your source code files in the left pane's file navigator in order to set breakpoints within your code.
 
 1. Click "Resume script execution" again to invoke your function and move the debugger into your code, seen below:
 
