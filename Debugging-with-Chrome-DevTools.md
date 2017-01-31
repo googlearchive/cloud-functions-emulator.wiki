@@ -1,24 +1,41 @@
 **Table of Contents**
 * [The Chrome DevTools Debugger](#the-chrome-devtools-debugger)
-  * [Additional reading](#additional-reading)
 * [Debugging functions in `childprocess` isolation mode](#debugging-functions-in-childprocess-isolation-mode)
 * [Debugging functions in `inprocess` isolation mode](#debugging-functions-in-inprocess-isolation-mode)
+* [Additional Chrome DevTools reading](#additional-chrome-devtools-reading)
 
 ## The Chrome DevTools Debugger
 
 The Chrome DevTools are a set of web authoring and debugging tools built into Google Chrome. As of Node.js v6.3.1 you can use the DevTools to debug and profile your Node.js code.
 
-### Additional reading
+## Debugging functions in `childprocess` isolation mode
+
+1. Enable debugging:
+
+        functions config set inspect true
+
+1. Restart the Emulator:
+
+        functions restart
+
+    You should see `Inspect mode is enabled for the Supervisor. During function execution the debugger will listen on port 9229 and the Chrome debugging URL will be printed to the console.` printed to the console.
+
+1. Deploy a function.
+1. Call the function.
+
+    You should see something like the following printed to the console:
+    
+        Function execution paused. Connect to the debugger on port 9229 (e.g. using the "node2" launch type in VSCode), or open the following URL in Chrome:
+
+            chrome-devtools://devtools/remote/serve_file/@60cd6e859b9f557d2312f5bf532f6aec5f284980/inspector.html?experiments=true&v8only=true&ws=localhost:9229/fae86ac1-2e59-46b8-9b08-3e997104662c
+
+## Debugging functions in `inprocess` isolation mode
+
+TODO
+
+## Additional Chrome DevTools reading
 
 * https://nodejs.org/api/debugger.html#debugger_v8_inspector_integration_for_node_js
 * https://medium.com/@paul_irish/debugging-node-js-nightlies-with-chrome-devtools-7c4a1b95ae27
 * https://mattdesl.svbtle.com/debugging-nodejs-in-chrome-devtools
 * https://blog.hospodarets.com/nodejs-debugging-in-chrome-devtools
-
-## Debugging functions in `childprocess` isolation mode
-
-TODO
-
-## Debugging functions in `inprocess` isolation mode
-
-TODO
