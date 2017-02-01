@@ -3,7 +3,7 @@
 * [The Visual Studio Code Debugger](#the-visual-studio-code-debugger)
 * [Debugging functions in `childprocess` isolation mode](#debugging-functions-in-childprocess-isolation-mode)
 * [Debugging functions in `inprocess` isolation mode](#debugging-functions-in-inprocess-isolation-mode)
-* [Additional Visual Studio Code reading](#additional-visual-studio-tools-reading)
+* [Additional Visual Studio Code reading](#additional-visual-studio-code-reading)
 
 ## The Visual Studio Code Debugger
 
