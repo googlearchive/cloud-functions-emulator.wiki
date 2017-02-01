@@ -72,7 +72,7 @@ In `childprocess` isolation mode, functions are invoked in their own processes, 
 
     ![WebStorm Debugging 6](https://github.com/GoogleCloudPlatform/cloud-functions-emulator/blob/master/docs/images/debugging-webstorm-6.png)
 
-1. WebStorm will disconnect from the debugger automatically when your function finished executing.
+1. WebStorm will disconnect from the debugger automatically when your function finishes executing.
 
 ## Debugging functions in `inprocess` isolation mode
 
