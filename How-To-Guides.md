@@ -9,7 +9,7 @@
 * [[Viewing logs|Viewing logs]]
 * [[Debugging functions|Debugging functions]]
   * [[Chrome DevTools|Debugging with Chrome DevTools]]
-  * [[VSCode|Debugging with Visual Studio Code]]
+  * [[Visual Studio Code|Debugging with Visual Studio Code]]
   * [[WebStorm|Debugging with WebStorm]]
   * [[node-inspector|Debugging with node-inspector]]
 * [[Accessing the REST API|Accessing the REST API]]
