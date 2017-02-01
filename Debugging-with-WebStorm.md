@@ -60,17 +60,17 @@ In `childprocess` isolation mode, functions are invoked in their own processes, 
 1. In WebStorm, run the "Debug Function" configuration that you created earlier.
 1. Script execution will be paused on the first line of the Emulator's `worker.js` file, seen below:
 
-    ![WebStorm Debugging 4](https://github.com/GoogleCloudPlatform/cloud-functions-emulator/blob/master/docs/images/debugging-vscode-4.png)
+    ![WebStorm Debugging 4](https://github.com/GoogleCloudPlatform/cloud-functions-emulator/blob/master/docs/images/debugging-webstorm-4.png)
 
 1. At this point your function code has not yet been loaded into the worker.
 
     Click "Resume Program" once to load your function into the debugger prior to invoking your function. The script will pause again right before the line that would invoke your function, seen below.
 
-    ![WebStorm Debugging 5](https://github.com/GoogleCloudPlatform/cloud-functions-emulator/blob/master/docs/images/debugging-vscode-5.png)
+    ![WebStorm Debugging 5](https://github.com/GoogleCloudPlatform/cloud-functions-emulator/blob/master/docs/images/debugging-webstorm-5.png)
 
 1. Click "Resume Program" again to invoke your function and move the debugger into your code, seen below:
 
-    ![WebStorm Debugging 6](https://github.com/GoogleCloudPlatform/cloud-functions-emulator/blob/master/docs/images/debugging-vscode-6.png)
+    ![WebStorm Debugging 6](https://github.com/GoogleCloudPlatform/cloud-functions-emulator/blob/master/docs/images/debugging-webstorm-6.png)
 
 1. WebStorm will disconnect from the debugger automatically when your function finished executing.
 
