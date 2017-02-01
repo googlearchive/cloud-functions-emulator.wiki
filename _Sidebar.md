@@ -6,6 +6,7 @@
 * [[Deploying functions|Deploying functions]]
 * [[Calling functions|Calling functions]]
 * [[Viewing logs|Viewing logs]]
+* [[Mocking function dependencies|Mocking function dependencies]]
 * [[Debugging functions|Debugging functions]]
   * [[Chrome DevTools|Debugging with Chrome DevTools]]
   * [[Visual Studio Code|Debugging with Visual Studio Code]]
