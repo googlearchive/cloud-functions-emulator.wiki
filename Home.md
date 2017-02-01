@@ -13,13 +13,13 @@ _Disclaimer: This is not an official Google product._
 
 **Table of Contents**
 
-* [What is this?](#what-is-this)
+* [What is the Google Cloud Functions Emulator?](#what-is-the-google-cloud-functions-emulator)
 * [How do I get started?](#how-do-i-get-started)
 * [Where is the documentation?](#where-is-the-documentation)
   * CLI Docs: `functions --help`
   * [[How-To Guides|How-To Guides]]
 
-## What is this?
+## What is the Google Cloud Functions Emulator?
 
 The **Google Cloud Functions Emulator** is a Node.js application that implements the Google Cloud Functions API, and includes a CLI with which you can manage the application.
 
