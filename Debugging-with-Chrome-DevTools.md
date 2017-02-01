@@ -1,4 +1,5 @@
 **Table of Contents**
+
 * [The Chrome DevTools Debugger](#the-chrome-devtools-debugger)
 * [Debugging functions in `childprocess` isolation mode](#debugging-functions-in-childprocess-isolation-mode)
 * [Debugging functions in `inprocess` isolation mode](#debugging-functions-in-inprocess-isolation-mode)
