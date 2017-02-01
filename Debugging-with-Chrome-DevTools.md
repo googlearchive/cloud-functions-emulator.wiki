@@ -97,7 +97,7 @@ In `inprocess` isolation mode, functions are invoked within the main Emulator pr
 
     ![Chrome Debugging 3](https://github.com/GoogleCloudPlatform/cloud-functions-emulator/blob/master/docs/images/debugging-chrome-3.png)
 
-    Note that you won't be able to invoke another function until the paused function finished executing.
+    Note that you won't be able to invoke another function until the paused function finishes executing.
 
 ## Additional Chrome DevTools reading
 
