@@ -1,3 +1,5 @@
+<img src="https://avatars2.githubusercontent.com/u/2810941?v=3&s=96" alt="Google Inc. logo" title="Google" align="right" height="96" width="96"/>
+
 # Google Cloud Functions Emulator
 
 [![NPM][1]][2] [![Tests][3]][4] [![Coverage][5]][6]
