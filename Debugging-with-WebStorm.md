@@ -30,7 +30,7 @@ In `childprocess` isolation mode, functions are invoked in their own processes, 
 
     Name the configuration "Debug Function" and click "OK" to save it:
 
-    ![WebStorm Debugging 2](https://github.com/GoogleCloudPlatform/cloud-functions-emulator/blob/master/docs/images/debugging-webstorm-2.png)
+    ![WebStorm Debugging 3](https://github.com/GoogleCloudPlatform/cloud-functions-emulator/blob/master/docs/images/debugging-webstorm-3.png)
 
 1. Open the file that you want to debug and set a breakpoint by clicking to the left of the line number of the line where you want to set the breakpoint.
 
@@ -90,7 +90,7 @@ In `inprocess` isolation mode, functions are invoked within the main Emulator pr
 
     Name the configuration "Debug Function" and click "OK" to save it:
 
-    ![WebStorm Debugging 2](https://github.com/GoogleCloudPlatform/cloud-functions-emulator/blob/master/docs/images/debugging-webstorm-2.png)
+    ![WebStorm Debugging 3](https://github.com/GoogleCloudPlatform/cloud-functions-emulator/blob/master/docs/images/debugging-webstorm-3.png)
 
 1. Open the file that you want to debug and set a breakpoint by clicking to the left of the line number of the line where you want to set the breakpoint.
 
@@ -120,11 +120,11 @@ In `inprocess` isolation mode, functions are invoked within the main Emulator pr
 
 1. Script execution will be paused right before the line that would invoke your function, seen below.
 
-    ![WebStorm Debugging 2](https://github.com/GoogleCloudPlatform/cloud-functions-emulator/blob/master/docs/images/debugging-webstorm-5.png)
+    ![WebStorm Debugging 5](https://github.com/GoogleCloudPlatform/cloud-functions-emulator/blob/master/docs/images/debugging-webstorm-5.png)
 
 1. Click "Continue" to invoke your function and move the debugger into your code, seen below:
 
-    ![WebStorm Debugging 3](https://github.com/GoogleCloudPlatform/cloud-functions-emulator/blob/master/docs/images/debugging-webstorm-6.png)
+    ![WebStorm Debugging 6](https://github.com/GoogleCloudPlatform/cloud-functions-emulator/blob/master/docs/images/debugging-webstorm-6.png)
 
     Note that you won't be able to invoke another function until the paused function finishes executing.
 
