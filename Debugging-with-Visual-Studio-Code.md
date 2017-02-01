@@ -139,4 +139,5 @@ In `inprocess` isolation mode, functions are invoked within the main Emulator pr
 
 ## Additional Visual Studio Code reading
 
-* 
+* https://code.visualstudio.com/Docs/editor/debugging
+* https://code.visualstudio.com/docs/editor/node-debugging#_experimental-nodejs-debugger-node2
