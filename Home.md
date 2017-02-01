@@ -20,6 +20,8 @@ _Disclaimer: This is not an official Google product._
 * [Where is the documentation?](#where-is-the-documentation)
   * CLI Docs: `functions --help`
   * [[How-To Guides|How-To Guides]]
+* [Contributing](#contributing)
+* [License](#license)
 
 ## What is the Google Cloud Functions Emulator?
 
@@ -75,3 +77,17 @@ For a quick reference, the Emulator CLI is self-documenting. Run the following t
     functions --help
 
 For everything else see the [[How-To Guides|How-To Guides]].
+
+## Contributing
+
+To give feedback, report a bug, or request a feature, please [open an issue](https://github.com/GoogleCloudPlatform/cloud-functions-emulator/issues).
+
+To contribute a change, [check out the contributing guide](https://github.com/GoogleCloudPlatform/cloud-functions-emulator/blob/master/.github/CONTRIBUTING.md).
+
+## License
+
+Copyright 2017, Google, Inc.
+
+Licensed under the Apache License, Version 2.0
+
+See the [full license](https://github.com/GoogleCloudPlatform/cloud-functions-emulator/blob/master/LICENSE).
