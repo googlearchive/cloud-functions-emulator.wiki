@@ -28,7 +28,7 @@ Each deployed function has its own worker processe, separate from the main Emula
 1. [Call your function](https://github.com/GoogleCloudPlatform/cloud-functions-emulator/wiki/Calling-functions) to have it's worker created.
 1. [Check the logs](https://github.com/GoogleCloudPlatform/cloud-functions-emulator/wiki/Viewing-logs) to see what port the debugger is listening on.
     
-        Debugger (via --inspect) for /gcp-next-2017-agent/us-central1/helloPOST listening on port 9229.
+        Debugger (via --inspect) for /YOUR_PROJECT_ID/us-central1/helloPOST listening on port 9229.
         Debugger listening on port 9229.
         Warning: This is an experimental feature and could change at any time.
         To start debugging, open the following URL in Chrome:
