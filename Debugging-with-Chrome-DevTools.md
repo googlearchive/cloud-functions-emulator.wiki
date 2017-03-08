@@ -1,42 +1,64 @@
 **Table of Contents**
 
 * [The Chrome DevTools Debugger](#the-chrome-devtools-debugger)
-* [Debugging functions](#debugging-functions)
+* [Inspecting functions via `--inspect`](#debugging-functions)
 * [Additional Chrome DevTools reading](#additional-chrome-devtools-reading)
 
 ## The Chrome DevTools Debugger
 
-The Chrome DevTools are a set of web authoring and debugging tools built into Google Chrome. As of Node.js v6.3.1 you can use the DevTools to debug and profile your Node.js code.
+The Chrome DevTools are a set of web authoring and debugging tools built into
+Google Chrome. As of Node.js v6.3.1 you can use the DevTools to debug and
+profile your Node.js code.
 
-## Debugging functions
+## Inspecting functions
 
-Each deployed function has its own worker processe, separate from the main Emulator process. This is more secure and safer for the Emulator and simulates production, but it means there's a different debugger running for each deployed function.
+Each deployed function has its own worker process, separate from the main
+Emulator process. This is more secure and safer for the Emulator and simulates
+production, but it means there's a different debugger running for each deployed
+function.
 
-1. Enable debugging:
+For more information on the standard Node.js `--inspect` flag, see
+[V8 Inspector Integration for Node.js](https://nodejs.org/api/debugger.html#debugger_v8_inspector_integration_for_node_js).
 
-        functions config set inspect true
+For more information on the newer Node.js `--debug` flag, see
+[Node.js Debugger](https://nodejs.org/api/debugger.html#debugger_advanced_usage).
 
-1. Restart the Emulator:
+1.  Before you can debug a function, you need to deploy it:
 
-        functions restart
+        functions deploy helloWorld --trigger-http
+
+    See [[Deploying functions|Deploying functions]].
+
+1.  To inspect a function using the newer Node.js `--inspect` method, run the
+    following:
+
+        functions inspect helloWorld
 
     You should see something like the following printed to the console:
 
-        Inspect mode is enabled for the Supervisor. Check the logs for the workers' debugger ports.
+        Debugger for helloWorld listening on port 9229.
 
-1. [Deploy your function](https://github.com/GoogleCloudPlatform/cloud-functions-emulator/wiki/Deploying-functions), if you haven't already.
-1. [Call your function](https://github.com/GoogleCloudPlatform/cloud-functions-emulator/wiki/Calling-functions) to have it's worker created.
-1. [Check the logs](https://github.com/GoogleCloudPlatform/cloud-functions-emulator/wiki/Viewing-logs) to see what port the debugger is listening on.
+    You can also configure the Debugger's port and/or force the function to
+    pause execution until you attach to the Debugger. Run
+    `functions inspect --help` for details.
+
+1.  [[Check the logs|Viewing logs]] to see the `chrome-devtools` uri to paste
+    into a new Chrome tab. The logs should show something like this:
     
-        Debugger (via --inspect) for /YOUR_PROJECT_ID/us-central1/helloPOST listening on port 9229.
+        Debugger (via --inspect) for /YOUR_PROJECT_ID/us-central1/helloWorld listening on port 9229.
         Debugger listening on port 9229.
         Warning: This is an experimental feature and could change at any time.
         To start debugging, open the following URL in Chrome:
             chrome-devtools://devtools/remote/serve_file/@60cd6e859b9f557d2312f5bf532f6aec5f284980/inspector.html?experiments=true&v8only=true&ws=localhost:9229/f836e979-c48f-4329-b2aa-81f31599a287
 
-1. Open the printed `chrome-devtools` URI into a new tab in Chrome.
-1. Call your function to load its code into the debugger.
-1. Set breakpoints in your function code and call it again to debug.
+1.  Open the printed `chrome-devtools` URI into a new tab in Chrome.
+1.  If your function's code hasn't been loaded into Chrome Devtools yet,
+    [[call your function|Calling functions]] to load its code.
+1.  Set a breakpoint in your function's code.
+1.  [[Call your function|Calling functions]] again to start debugging, seen
+    below:
+
+    ![Chome Devtools Debugging 1](https://github.com/GoogleCloudPlatform/cloud-functions-emulator/blob/master/docs/images/debugging-chrome-3.png)       
 
 ## Additional Chrome DevTools reading
 
