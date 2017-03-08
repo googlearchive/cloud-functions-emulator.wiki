@@ -1,7 +1,7 @@
 **Table of Contents**
 
 * [The Chrome DevTools Debugger](#the-chrome-devtools-debugger)
-* [Inspecting functions via `--inspect`](#debugging-functions)
+* [Debugging functions](#debugging-functions)
 * [Additional Chrome DevTools reading](#additional-chrome-devtools-reading)
 
 ## The Chrome DevTools Debugger
@@ -18,10 +18,10 @@ production, but it means there's a different debugger running for each deployed
 function.
 
 For more information on the standard Node.js `--inspect` flag, see
-[V8 Inspector Integration for Node.js](https://nodejs.org/api/debugger.html#debugger_v8_inspector_integration_for_node_js).
+[V8 Inspector Integration for Node.js][inspector].
 
 For more information on the newer Node.js `--debug` flag, see
-[Node.js Debugger](https://nodejs.org/api/debugger.html#debugger_advanced_usage).
+[Node.js Debugger][debugger].
 
 1.  Before you can debug a function, you need to deploy it:
 
@@ -44,7 +44,7 @@ For more information on the newer Node.js `--debug` flag, see
 
 1.  [[Check the logs|Viewing logs]] to see the `chrome-devtools` uri to paste
     into a new Chrome tab. The logs should show something like this:
-    
+
         Debugger (via --inspect) for /YOUR_PROJECT_ID/us-central1/helloWorld listening on port 9229.
         Debugger listening on port 9229.
         Warning: This is an experimental feature and could change at any time.
@@ -58,7 +58,16 @@ For more information on the newer Node.js `--debug` flag, see
 1.  [[Call your function|Calling functions]] again to start debugging, seen
     below:
 
-    ![Chome Devtools Debugging 1](https://github.com/GoogleCloudPlatform/cloud-functions-emulator/blob/master/docs/images/debugging-chrome-3.png)       
+    ![Chome Devtools Debugging 1][img_1]
+
+1.  To stop debugging your function, run the following:
+
+        functions reset helloWorld
+
+    or to restart the function and keep its debugging settings, run the
+    following:
+
+        functions reset helloWorld --keep
 
 ## Additional Chrome DevTools reading
 
@@ -66,3 +75,7 @@ For more information on the newer Node.js `--debug` flag, see
 * https://medium.com/@paul_irish/debugging-node-js-nightlies-with-chrome-devtools-7c4a1b95ae27
 * https://mattdesl.svbtle.com/debugging-nodejs-in-chrome-devtools
 * https://blog.hospodarets.com/nodejs-debugging-in-chrome-devtools
+
+[inspector]: https://nodejs.org/api/debugger.html#debugger_v8_inspector_integration_for_node_js
+[debugger]: https://nodejs.org/api/debugger.html#debugger_advanced_usage
+[img_1]: https://github.com/GoogleCloudPlatform/cloud-functions-emulator/blob/master/docs/images/debugging-chrome-3.png
