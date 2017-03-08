@@ -57,7 +57,8 @@ For more information on the newer Node.js `--inspect` flag, see
 
     ![Chome Devtools Debugging 1][img_1]
 
-1.  To stop debugging your function, run the following:
+1.  You can disconnect from the debugger by closing the Chrome tab.
+1.  To take your function out of debug mode, run the following:
 
         functions reset helloWorld
 
@@ -65,6 +66,8 @@ For more information on the newer Node.js `--inspect` flag, see
     following:
 
         functions reset helloWorld --keep
+
+     Run `functions reset --help` for details.
 
 ## Additional Chrome DevTools reading
 
