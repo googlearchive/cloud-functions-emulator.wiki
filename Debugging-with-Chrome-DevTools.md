@@ -10,18 +10,15 @@ The Chrome DevTools are a set of web authoring and debugging tools built into
 Google Chrome. As of Node.js v6.3.1 you can use the DevTools to debug and
 profile your Node.js code.
 
-## Inspecting functions
+## Debugging functions
 
 Each deployed function has its own worker process, separate from the main
 Emulator process. This is more secure and safer for the Emulator and simulates
 production, but it means there's a different debugger running for each deployed
 function.
 
-For more information on the standard Node.js `--inspect` flag, see
+For more information on the newer Node.js `--inspect` flag, see
 [V8 Inspector Integration for Node.js][inspector].
-
-For more information on the newer Node.js `--debug` flag, see
-[Node.js Debugger][debugger].
 
 1.  Before you can debug a function, you need to deploy it:
 
