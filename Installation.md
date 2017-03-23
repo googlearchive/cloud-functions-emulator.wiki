@@ -40,4 +40,3 @@ The binaries are available at:
 
 * `bin/functions` - The CLI, you could symlink this into `/usr/local/bin` or something
 * `bin/emulator` - The Emulator service
-* `bin/supervisor` - The Supervisor service
