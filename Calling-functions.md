@@ -30,7 +30,13 @@ To get the exact Trigger URL of a locally deployed `helloWorld` HTTP function, y
 
 To pass data to an HTTP function using the `call` command, use either the `--data` or `--file` flags:
 
+On Linux/Mac:
+
     functions call helloWorld --data='{"message":"Hello, World"}'
+
+On Windows:
+
+    functions call helloWorld --data={\"message\":\"Hello, World\"}
 
 or
 
@@ -52,7 +58,13 @@ With the Emulator it's very similar:
 
 To pass data to a background function using the `call` command, use either the `--data` or `--file` flags:
 
-    functions call helloWorld --data='{"message":"Hello, World!"}'
+On Linux/Mac:
+
+    functions call helloWorld --data='{"message":"Hello, World"}'
+
+On Windows:
+
+    functions call helloWorld --data={\"message\":\"Hello, World\"}
 
 or
 
@@ -66,12 +78,24 @@ If your background function synchronously returns data, returns a promise that r
 
 You can manually simulate a [Cloud Storage file](https://cloud.google.com/storage/docs/json_api/v1/objects#resource) when you call the function, for example:
 
+On Linux/Mac:
+
     functions call helloWorld --data='{"name":"test.txt","bucket":"my-bucket"}'
+
+On Windows:
+
+    functions call helloWorld --data={\"name\":\"test.txt\",\"bucket\":\"my-bucket\"}
 
 ### Cloud Pub/Sub topic trigger
 
 You can manually simulate a [Cloud Pub/Sub message](https://cloud.google.com/pubsub/docs/reference/rest/v1/PubsubMessage) when you call the function, for example:
 
+On Linux/Mac:
+
     functions call helloWorld --data='{"data":"Sm9obg=="}'
+
+On Windows:
+
+    functions call helloWorld --data={\"data\":\"Sm9obg==\"}
 
 where `"Sm9obg=="` is `"John"` encoded as a `base64` string.
