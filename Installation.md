@@ -56,4 +56,4 @@ The fix:
 
 ### ENOENT: Insufficient permissions
 
-A proper installation of Node.js and `npm` should not require the use of `sudo`. You should not have to `sudo npm install` anything, nor should you have to `sudo node` anything.
+A proper installation of Node.js and `npm` should not require the use of `sudo`. You should not have to `sudo npm install` anything, nor should you have to `sudo node` anything. For more information see [Setting up a Node.js Development Environment](https://cloud.google.com/nodejs/docs/setup).
