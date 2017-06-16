@@ -6,7 +6,7 @@
 
 The Emulator CLI's `call` commands mirrors that of the Cloud SDK. To call a `helloWorld` HTTP function that's been deployed to the production Google Cloud Functions service you might run one of the following commands:
 
-    gcloud alpha functions call helloWorld
+    gcloud beta functions call helloWorld
 
 or
 
@@ -50,7 +50,7 @@ If your HTTP function sends a response body then it will be printed to your term
 
 To call a `helloWorld` background function that's been deployed to the production Google Cloud Functions service you might run the following command:
 
-    gcloud alpha functions call helloWorld
+    gcloud beta functions call helloWorld
 
 With the Emulator it's very similar:
 
