@@ -36,7 +36,7 @@ On Linux/Mac:
 
 On Windows:
 
-    functions call helloWorld --data={\"message\":\"Hello, World\"}
+    functions call helloWorld --data '{\"message\":\"Hello, World\"}'
 
 or
 
@@ -64,7 +64,7 @@ On Linux/Mac:
 
 On Windows:
 
-    functions call helloWorld --data={\"message\":\"Hello, World\"}
+    functions call helloWorld --data '{\"message\":\"Hello, World\"}'
 
 or
 
@@ -84,7 +84,7 @@ On Linux/Mac:
 
 On Windows:
 
-    functions call helloWorld --data={\"name\":\"test.txt\",\"bucket\":\"my-bucket\"}
+    functions call helloWorld --data '{\"name\":\"test.txt\",\"bucket\":\"my-bucket\"}'
 
 ### Cloud Pub/Sub topic trigger
 
@@ -96,6 +96,6 @@ On Linux/Mac:
 
 On Windows:
 
-    functions call helloWorld --data={\"data\":\"Sm9obg==\"}
+    functions call helloWorld --data '{\"data\":\"Sm9obg==\"}'
 
 where `"Sm9obg=="` is `"John"` encoded as a `base64` string.
