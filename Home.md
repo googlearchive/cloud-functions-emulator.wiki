@@ -54,6 +54,8 @@ The Emulator allows you to **deploy**, **run**, and **debug** your Cloud Functio
 
         functions start
 
+    **Note: You can use the alias `functions-emulator` in the case that your PATH or shell already has a `functions` command.**
+
 1. Deploy your function:
 
         functions deploy helloWorld --trigger-http
