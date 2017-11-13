@@ -9,6 +9,14 @@ Try this:
 1.  `node -v` (verify this outputs v6.11.1 or newer)
 1.  `npm install -g @google-cloud/functions-emulator`
 
+If you're using the Emulator via Firebase Tools, then you'll want to do:
+
+1.  `npm uninstall -g @google-cloud/functions-emulator`
+1.  `npm uninstall -g firebase-tools`
+1.  `npm cache clean`
+1.  `node -v` (verify this outputs v6.11.1 or newer)
+1.  `npm install -g firebase-tools` (this will re-install the Emulator)
+
 ### Emulator failed to start
 
 The Emulator may fail to start for several reasons:
