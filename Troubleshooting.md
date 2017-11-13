@@ -36,12 +36,14 @@ The `grpc` dependency with native bindings is finicky. Wiping any trace of the E
 1.  Make sure your function's JavaScript code does not have any parse or runtime errors.
 1.  Check the Emulator's logs:
 
-        functions logs
+        functions logs read
 
 ### Getting more detailed logs
 
 1.  `functions config set verbose true`
 1.  `functions restart`
+1.  Do stuff (deploy/call a function)
+1.  `functions logs read`
 
 ### "functions" command is already taken in your shell
 
