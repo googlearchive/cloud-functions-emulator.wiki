@@ -1,5 +1,6 @@
 * [[Overview|Home]]
 * [[Installation|Installation]]
+* [[Troubleshooting|Troubleshooting]]
 
 **[[How-To Guides|How-To Guides]]**
 * [[Configuring the Emulator|Configuring the Emulator]]
