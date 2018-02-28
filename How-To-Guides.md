@@ -1,5 +1,6 @@
 * [[Overview|Home]]
 * [[Installation|Installation]]
+* [[Troubleshooting|Troubleshooting]]
 
 ------
 
